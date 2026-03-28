@@ -1,0 +1,13 @@
+{
+  "name": "tines-sdk",
+  "version": "0.1.0",
+  "description": "Tines REST API SDK generated for Electron",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
